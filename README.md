@@ -25,3 +25,4 @@ Deepening my cybersecurity skills at APU and turning what I learn into practical
 
 - YouTube: [HackAlert](https://www.youtube.com/@HackAlert0)
 - GitHub: [@oshr177](https://github.com/oshr177)
+- LinkedIn: [Takumi Shimizu](https://www.linkedin.com/in/takumi-shimizu/)
