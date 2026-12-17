@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Taku 👋
 
-<!--
-**oshr177/oshr177** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Year 2 Cybersecurity student at **Asia Pacific University (APU)** in Kuala Lumpur, Malaysia 🇲🇾
 
-Here are some ideas to get you started:
+I build Python automation and security tools — and create content that helps people avoid online scams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently building
+
+**[HackAlert](https://www.youtube.com/@HackAlert0)** — faceless cybersecurity Shorts channels in Japanese and English teaching scam and phishing prevention.
+
+## 🚀 Featured projects
+
+- **[Security Checkup](https://github.com/oshr177/security-checkup)** — Python CLI that audits your Windows PC for common security risks (firewall, Defender, open ports, updates & more) and gives it a 0–100 security score.
+- **[Price Monitor](https://github.com/oshr177/price-monitor)** — Python price tracker for Lazada & Shopee that checks prices on a schedule and sends Telegram alerts when they drop.
+
+## 🛠️ Tech & interests
+
+Python · Automation · Cybersecurity · Web scraping · Telegram bots · Scam & phishing prevention
+
+## 🌱 Currently learning
+
+Deepening my cybersecurity skills at APU and turning what I learn into practical tools and educational content.
+
+## 📫 Find me
+
+- YouTube: [HackAlert](https://www.youtube.com/@HackAlert0)
+- GitHub: [@oshr177](https://github.com/oshr177)
