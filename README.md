@@ -11,11 +11,11 @@ I build Python automation and security tools — and create content that helps p
 ## 🚀 Featured projects
 
 - **[Security Checkup](https://github.com/oshr177/security-checkup)** — plain-English security checkup for small websites and domains: email authentication (SPF/DKIM/DMARC), HTTPS/SSL and security headers, with prioritised fixes.
-- **[Price Monitor](https://github.com/oshr177/price-monitor)** — Python price tracker for Lazada & Shopee that checks prices on a schedule and sends Telegram alerts when they drop.
+- **[Price Monitor](https://github.com/oshr177/price-monitor)** — lightweight Python competitor price monitor that scrapes product pages on a schedule, keeps full price history in CSV/Excel, and sends email alerts when prices change.
 
 ## 🛠️ Tech & interests
 
-Python · Automation · Cybersecurity · Web scraping · Telegram bots · Scam & phishing prevention
+Python · Automation · Cybersecurity · Web scraping · Email security · Scam & phishing prevention
 
 ## 🌱 Currently learning
 
