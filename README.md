@@ -10,7 +10,7 @@ I build Python automation and security tools — and create content that helps p
 
 ## 🚀 Featured projects
 
-- **[Security Checkup](https://github.com/oshr177/security-checkup)** — Python CLI that audits your Windows PC for common security risks (firewall, Defender, open ports, updates & more) and gives it a 0–100 security score.
+- **[Security Checkup](https://github.com/oshr177/security-checkup)** — plain-English security checkup for small websites and domains: email authentication (SPF/DKIM/DMARC), HTTPS/SSL and security headers, with prioritised fixes.
 - **[Price Monitor](https://github.com/oshr177/price-monitor)** — Python price tracker for Lazada & Shopee that checks prices on a schedule and sends Telegram alerts when they drop.
 
 ## 🛠️ Tech & interests
